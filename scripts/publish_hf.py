@@ -24,7 +24,7 @@ def main() -> None:
     parser.add_argument(
         "--repo-id",
         required=True,
-        help="Target Hugging Face repo id, e.g. <org>/att-otel-thinking-low-decision-1.1",
+        help="Target Hugging Face repo id, e.g. att/att-otel-thinking-low-decision-1.1",
     )
     parser.add_argument(
         "--local-dir",

@@ -13,7 +13,7 @@ pytest -q tests/test_serve.py
 ## Download Adapters from Hugging Face
 
 ```bash
-hf download <org>/att-otel-thinking-low-decision-1.1 --local-dir ./weights
+hf download att/att-otel-thinking-low-decision-1.1 --local-dir ./weights
 ```
 
 ## Start vLLM Multi LoRA Server
@@ -50,7 +50,7 @@ python serve.py \
 
 ```bash
 export HF_TOKEN=<your_hf_write_token>
-python scripts/publish_hf.py --repo-id <org>/att-otel-thinking-low-decision-1.1
+python scripts/publish_hf.py --repo-id att/att-otel-thinking-low-decision-1.1
 ```
 
 Pass `--public` only after AT&T approves public weights release.

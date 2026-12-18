@@ -9,14 +9,14 @@ Submit at https://benchmarkheaven.com/submit or open an issue on `fstandhartinge
 Open-Weights Self-Hosted (`TypeSafeAdapter` / `/v1/systemone` loopback HTTP server)
 
 ## Links (replace placeholders after publishing)
-- Hugging Face weights repo (~46 MB PEFT LoRAs + frozen gate config): `https://huggingface.co/<org>/att-otel-thinking-low-decision-1.1`
+- Hugging Face weights repo (~46 MB PEFT LoRAs + frozen gate config): `https://huggingface.co/att/att-otel-thinking-low-decision-1.1`
 - GitHub serving repository: `https://github.com/maustin10/att-otel-thinking-low-decision-1.1`
 - Base model: `google/gemma-4-26B-A4B-it` (Apache 2.0)
 
 ## Reproducible Launch Commands
 1. Download the two PEFT adapters (`otel-v06`, `otel-think-v2`) and `frozen_sprint4c_v2_acc.json`:
    ```bash
-   hf download <org>/att-otel-thinking-low-decision-1.1 --local-dir ./weights
+   hf download att/att-otel-thinking-low-decision-1.1 --local-dir ./weights
    ```
 2. Launch vLLM Multi-LoRA with processed logprobs and prefix caching:
    ```bash
